@@ -1,7 +1,6 @@
 - 👋 Yo wsp, I’m @Rens-Dev
 - 👀 I’m interested in Full-Stack Development
 - 🌱 I’m currently learning React TypeScript
-- 📫 How to reach : Discord: rensplays :
 
 <!---
 Rens-Dev/Rens-Dev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
